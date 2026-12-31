@@ -1,6 +1,6 @@
 # Related research papers
 
-Grouped list; BibTeX entries are in `references.bib` (used by the LaTeX folder).
+Grouped list; BibTeX entries are in `references.bib`.
 These were compiled from memory and the cited paper's context, not downloaded: verify volume, pages and years against the
 publisher before submission. The paper `paper.pdf` itself (APEX-NAV) is the primary baseline reference.
 

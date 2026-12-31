@@ -1,7 +1,7 @@
 # Simulation details (no external dataset)
 
 The study uses a procedurally generated simulation; there is no fixed dataset. Every scenario is reproducible from an integer seed.
-Source: `01_Final_Source_Code_and_Config/environment/`.
+Source: [`environment/`](../../environment/).
 
 | Item | Value |
 |---|---|
@@ -31,7 +31,7 @@ python run_ablation.py                            # beta sweep and LiDAR-noise s
 python make_paper_figures.py ; python make_paper_figures2.py ; python make_architecture.py
 python -m pytest tests                            # 29 tests
 ```
-Trained checkpoints are in `01_.../checkpoints/`.
+Trained checkpoints are in [`checkpoints/`](../../checkpoints/).
 
 ## Known deviations from the paper (be explicit in the manuscript)
 - Replay is uniform, not prioritised.
