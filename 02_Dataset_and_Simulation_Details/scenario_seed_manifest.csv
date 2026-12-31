@@ -1,0 +1,6 @@
+purpose,seed_range,episodes_per_method,notes
+training evaluation,50000-50029,30,checkpoint selection during training; overlap with training scenarios unverified
+main benchmark,1000-1099,100,same scenarios for every method
+beta / noise ablation,2000-2049,50,run_ablation.py
+APEX-Shield threshold tuning,4000-4059,60,"reported in project notes; underlying tuning log and selected constants not independently verified"
+obstacle-density stress test,6000+,30 per cell,extra static obstacles 0/4/8/12
